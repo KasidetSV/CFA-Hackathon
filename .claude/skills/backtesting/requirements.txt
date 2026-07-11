@@ -1,0 +1,5 @@
+yfinance
+backtesting
+pandas
+streamlit
+bokeh

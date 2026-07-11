@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# cached price data & generated plots
+.claude/skills/backtesting/data/*
+!.claude/skills/backtesting/data/.gitkeep
